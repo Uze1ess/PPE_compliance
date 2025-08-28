@@ -1,0 +1,37 @@
+# 🦺 PPE Detection using YOLO  
+
+This project applies **YOLO (You Only Look Once)**, one of the most popular computer vision models, to detect unsafe behaviors related to **lacking PPE**, such as **safety vests, helmets, and gloves**.  
+
+---
+
+## 📂 Resources  
+- 📊 **Dataset**: [Roboflow Dataset](https://app.roboflow.com/yololam/sh17_violence_important_label)  
+- 🤖 **Pre-trained Models**: [Google Drive](https://drive.google.com/drive/folders/1z_ONATSGLVbbke7Q8VdUcfzbLNmz6KW7?usp=sharing)  
+
+---
+
+## 📁 Repository Structure  
+- 🏋️ **Train_Code**: Training YOLO models.  
+- 🛠️ **Reprocessing Data**: Data preprocessing pipeline.  
+- 📑 **Documents**: Final reports and references.  
+- 📊 **Report Data**: Data visualization and model performance analysis.  
+- 💻 **Demo**: Demo application to run YOLO models.  
+
+---
+
+## 🚀 Installation  
+
+### 🔹 Frontend Demo  
+```bash
+cd Demo/web/frontend_YOLO_web_app
+npm install
+npm run dev
+```
+
+### 🔹 Backend (Server)
+```bash
+python -m venv venv
+venv\scripts\activate   # On Windows
+# source venv/bin/activate  # On Linux/Mac
+pip install -r requirements.txt
+```
